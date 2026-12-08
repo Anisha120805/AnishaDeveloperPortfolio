@@ -1,0 +1,5 @@
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes rotateOrbit{from{transform:rotate(-28deg)}to{transform:rotate(332deg)}}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:.65}}
+.planet-large{animation:floaty 8s ease-in-out infinite}.planet-small{animation:floaty 6s ease-in-out infinite reverse}.portrait-frame{animation:floaty 7s ease-in-out infinite}.orbit-a{animation:rotateOrbit 28s linear infinite}.stars-one{animation:twinkle 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

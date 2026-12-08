@@ -1,0 +1,34 @@
+@import "./navbar.css";
+@import "./sections.css";
+@import "./animations.css";
+
+:root{font-family:"DM Sans",sans-serif;color:#f5f1ff;background:#070617;font-synthesis:none;text-rendering:optimizeLegibility;font-optical-sizing:auto;font-weight:400;scroll-behavior:smooth}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;min-width:320px;background:radial-gradient(ellipse at 75% 5%,#241044 0%,#0b0921 35%,#070617 72%);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+::selection{background:#9b4dff;color:white}
+.space-scene{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.star-layer{position:absolute;inset:-20%;background-image:radial-gradient(2px 2px at 20px 30px,#fff 98%,transparent),radial-gradient(1px 1px at 80px 110px,#c6a1ff 98%,transparent),radial-gradient(1px 1px at 180px 70px,#fff 98%,transparent);background-size:220px 180px;opacity:.42}
+.stars-two{transform:rotate(23deg) scale(1.2);opacity:.2}
+.nebula{position:absolute;width:48vw;height:48vw;border-radius:50%;filter:blur(90px);opacity:.14;background:#7526d5}
+.nebula-one{top:0;right:-15%}.nebula-two{top:48%;left:-24%;background:#1749a5}
+.planet{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#b79aff,#5832a6 34%,#1b174e 72%);box-shadow:inset -20px -22px 38px #03030e,0 0 55px #8a45f755}
+.planet-large{width:180px;height:180px;right:4%;top:28%}.planet-small{width:54px;height:54px;left:5%;top:63%;opacity:.7}
+.planet-large span{position:absolute;inset:28px -30px;border:2px solid #bd8aff88;border-radius:50%;transform:rotate(-25deg)}
+.orbit{position:absolute;border:1px solid #9c5aff26;border-radius:50%;width:70vw;height:22vw;top:24%;left:16%;transform:rotate(-18deg)}
+.orbit-two{width:50vw;height:16vw;top:58%;left:-8%;transform:rotate(20deg)}
+.earth-horizon{position:absolute;bottom:-38vw;left:50%;transform:translateX(-50%);width:110vw;height:45vw;border-radius:50%;background:radial-gradient(ellipse at 50% 0%,#5325a2 0%,#15123e 28%,#070617 68%);box-shadow:0 -15px 70px #8b43ff55}
+.section-wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto;position:relative}
+.content-section{padding:105px 0 25px}
+.section-card{margin-top:28px;padding:52px 54px;border:1px solid #a66bff55;border-radius:32px;background:linear-gradient(135deg,#100d2aee,#0b0922f2);box-shadow:0 24px 90px #02010b88}
+.section-heading{margin-bottom:34px}
+.section-heading>span,.achievement-strip>div>span{font-size:11px;letter-spacing:3px;color:#bb8cff;font-weight:700}
+.section-heading h2{font:700 clamp(30px,4vw,46px) "Playfair Display",serif;margin:12px 0 8px}
+.section-heading h2 em,.about-copy h3 em,.achievement-strip em{font-style:normal;color:#c18cff}
+.section-heading p{margin:0;color:#aaa5c3}
+.glass-card{border:1px solid #8051bd66;background:linear-gradient(145deg,#1b1535cc,#0c0a21e8);border-radius:20px;box-shadow:0 15px 40px #02010a55}
+.tag-list{display:flex;flex-wrap:wrap;gap:8px}
+.tag-list span,.strength-list span{font-size:12px;color:#d8c8f5;background:#8c52d51c;border:1px solid #9860dc55;border-radius:999px;padding:7px 11px}
+@media(max-width:700px){.section-wrap{width:min(100% - 32px,560px)}.content-section{padding-top:76px}.section-card{padding:32px 22px}.planet-large{width:100px;height:100px;right:-20px}.orbit{width:100vw;left:0}}
